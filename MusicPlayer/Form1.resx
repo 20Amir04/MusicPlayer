@@ -117,65 +117,7 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="&gt;&gt;closeButton.Name" xml:space="preserve">
-    <value>closeButton</value>
-  </data>
-  <data name="&gt;&gt;closeButton.Type" xml:space="preserve">
-    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;closeButton.Parent" xml:space="preserve">
-    <value>panel1</value>
-  </data>
-  <data name="&gt;&gt;closeButton.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;LogoLab.Name" xml:space="preserve">
-    <value>LogoLab</value>
-  </data>
-  <data name="&gt;&gt;LogoLab.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;LogoLab.Parent" xml:space="preserve">
-    <value>panel1</value>
-  </data>
-  <data name="&gt;&gt;LogoLab.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;Icon.Name" xml:space="preserve">
-    <value>Icon</value>
-  </data>
-  <data name="&gt;&gt;Icon.Type" xml:space="preserve">
-    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;Icon.Parent" xml:space="preserve">
-    <value>panel1</value>
-  </data>
-  <data name="&gt;&gt;Icon.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
-  <data name="panel1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>2, 0</value>
-  </data>
-  <data name="panel1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>700, 38</value>
-  </data>
-  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="panel1.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;panel1.Name" xml:space="preserve">
-    <value>panel1</value>
-  </data>
-  <data name="&gt;&gt;panel1.Type" xml:space="preserve">
-    <value>System.Windows.Forms.Panel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;panel1.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;panel1.ZOrder" xml:space="preserve">
-    <value>2</value>
-  </data>
   <data name="closeButton.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAABgAAAAQACAYAAAAncZJCAAAABGdBTUEAALGPC/xhBQAA/8dJREFUeF7s
@@ -24244,6 +24186,7 @@
   <data name="closeButton.SizeMode" type="System.Windows.Forms.PictureBoxSizeMode, System.Windows.Forms">
     <value>Zoom</value>
   </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
   <data name="closeButton.TabIndex" type="System.Int32, mscorlib">
     <value>2</value>
   </data>
@@ -30731,6 +30674,246 @@
   <data name="&gt;&gt;Icon.ZOrder" xml:space="preserve">
     <value>2</value>
   </data>
+  <data name="panel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>2, 0</value>
+  </data>
+  <data name="panel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>700, 38</value>
+  </data>
+  <data name="panel1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;panel1.Name" xml:space="preserve">
+    <value>panel1</value>
+  </data>
+  <data name="&gt;&gt;panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panel1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;panel1.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="btnRepeat.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnRepeat.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAqNJREFUSEvl
+        VT1MFEEURhHsbKwJNhIbRYkSEo0xYmEC/lQWVsbOAqIU1lpZWVgZo4mNpYkhsZZCS8qLxRGtzBF2b2fe
+        m/+ZhR3zll1y7B1HqPmSl5n95v3Mm/lubmTkWCLGeIpGALnkfegkSTLVyx+KGOPJQ2wsxjjKuZz3PhTG
+        uD+bm/xcFTvazLeHKvhEkx+GNOW3gg/GGLeRZdkEcZSn6bePNMZMeukvSSkHGmNqmkwpNeOcO49cviqK
+        GLU2v40xEwducmuLTTvrfsYiHgnOhsgZWpojyK/NvCUQ3ZQxtuusLwDEO0T5XEq9LKVeklIuI+6aJAO5
+        VI4oX2ihnwGIt0bb3DlvAdTdgR0AF9+9C9sAcLW5NgytVmtca/vL+7AtmHhAXIxxvOk3orUteAartQNJ
+        boiNUWLG2KTWpkVHAxk8aubcBzp35PJ9paRSzwNb7dG74OolJWcMHlf8qBDiBqJcacbQYo4gP1Rz2mW/
+        1CrUhRHxLOf8SsWVx4IovlDRZgw5RAHyc69zu909c1AXvejtGkF+2tmJedNnhBQCoGfX1tZKxyRhN/OQ
+        Z8jxKX0PegaoeN1p3TWC/FjsDOigF9lWdt05753zXCl1ub5YOuODrN1un6ZYYPjNGNdfoD6WbhdmKbH3
+        4W+nwyabfsOQpukF57wDED+aa2W7APqatS51zhec42sp7Tyivo8MFxDJVGX1vB71PeRyxVrPrXVWcVVe
+        fB8AxGolO7udH/G9iDF6HzbSlN9u5i1BHTAmL1rjOiHkkXN8I6W8I4R4qJRaULu7X0TERRqJ2/2muVsM
+        Icytr6+PVbn6JV6TjNGD51Pvw78kwfKP5CgYmLxGLcUk4TN00c56RdIlnp6GpnIG2KG/mb0i3W53Lg85
+        IKonvfzxw393Glf1UqFjEgAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="btnRepeat.Location" type="System.Drawing.Point, System.Drawing">
+    <value>504, 144</value>
+  </data>
+  <data name="btnRepeat.Size" type="System.Drawing.Size, System.Drawing">
+    <value>36, 36</value>
+  </data>
+  <data name="btnRepeat.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="&gt;&gt;btnRepeat.Name" xml:space="preserve">
+    <value>btnRepeat</value>
+  </data>
+  <data name="&gt;&gt;btnRepeat.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnRepeat.Parent" xml:space="preserve">
+    <value>pnlPlayer</value>
+  </data>
+  <data name="&gt;&gt;btnRepeat.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="btnNext.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnNext.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAllJREFUSEvt
+        VL2O1DAQPv4eAGhoEQUFD0DPK1BT0NHyCDwCPRUCCW1xyx1Cum4lKoqlgJZrdll0OhLPjGMnm0vsDJps
+        nHUisez190lWfvzNfJ4ZzxwcXOEySFP8nptirpR6JN/MfF3WmBeDmW/IM0nU66pyv1UK38acHqDQleuK
+        c1uojLIX4f9sNrs5ZG4RBADoMzMzKHJjTg8AKkGRz7RhbpitLY7Pzs7uy544YuZrY5tI4NDV3CBoO+b0
+        AEUXiJoByIOi2jvmIl8nWtvngRMcjr8R6aPwEXQe7w8gEXQCDQI1IpJpy2Jo7frD+fn5PeHF0fQCaiMA
+        QMXYb482AtgKIOgmRNP4VuRXlmVPA78T6lKkD/eJoE1RcL55dtEAVdYWXF04NiZ/s1gsbovNfD6/1dlO
+        NwK0Q6CrQey4cx7endwSuQB5Xv5MkuRJsEVFR941e6ZIDR1HAn00JrNtNFrnj8VWKfrkXCOH209AnIY1
+        EFPbG5Zpe0pED8RWKTx2tQjsqsEOgY1zrLU2LKmwNn+3Wq3u9rZA0y6Cywl0p5ZV1ZWXLicb9UUo8uaa
+        XqIGUWocAnkZA9auvySJfijc0AtRJ09FYGeKUBotKjIqqoq8lFM3xuSvJpNJ64yZ+9k0bLT/CLSdvBHw
+        CFS388gUp4imvY7diQfTNRI4ksITZrtmEZYqRS9X0Htmk+Vvl8vlHdnrTv3vYado6mrvCbUZc3qAQl+W
+        lUzRP1rbZ+H/eMDF6AVSPJE6aTI85vSAFH8YU3xdrZJBIce8GCFlaYovnfMnCPr9mHOFnfgLChpiSAxJ
+        yDoAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnNext.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="btnNext.Location" type="System.Drawing.Point, System.Drawing">
+    <value>450, 144</value>
+  </data>
+  <data name="btnNext.Size" type="System.Drawing.Size, System.Drawing">
+    <value>36, 36</value>
+  </data>
+  <data name="btnNext.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;btnNext.Name" xml:space="preserve">
+    <value>btnNext</value>
+  </data>
+  <data name="&gt;&gt;btnNext.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnNext.Parent" xml:space="preserve">
+    <value>pnlPlayer</value>
+  </data>
+  <data name="&gt;&gt;btnNext.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="btnPlayPause.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnPlayPause.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAbdJREFUSEvt
+        Vb1OwzAQDj8SEqhqz6E+h6E+FxY2JHZmZsQbsDLyBmVl4AF4ADojsbMyATsSCxsDSEjQtA26xEkdp5Ua
+        YOwnnaLE9vfdny9BsEBdSKGvFZgPBDqPomjdfl629ndIoDECJUqYBAU9toU+cpZXgiBYct7rQ4L+ZgEJ
+        OkZhEiW6iQS6aTf1nrONhX4HCXogUwEaS6ChBIqtyBcKumg0tkK7lSOpL+QJWNMxP63QC4rOiXOkXtpY
+        IEtRQW6NRvkaC6GgO9WiA+fo6lxCOQlmxXYECmOhtD5sEuhKtUj7PDNRjiD13IukME7bKIvGvLWBzoJg
+        Z83nq6CaoonAjIjiIm2gH3y+CiSQFci8z0jdaKoCTgM8+3wVlLsoJylHYo1beKhCJjafCKYH0G36fBW4
+        Anmhy1FkRWaPMzN9JfSuzzMTE4Gpng8QTBKF29xl923Qh87R+dvUjcAp5JiJlTCvKMypJWTwRZt/ELpd
+        hEBDtKMChRmo0FxKadDZXn9UIFAx7HiipukQ5jba7Ow723Lv6yO/obaAT0qYY2e53tyZBiV0X4XddwxN
+        DxE37Of/++Es4OMHGKnZN9c0M84AAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="btnPlayPause.Location" type="System.Drawing.Point, System.Drawing">
+    <value>364, 132</value>
+  </data>
+  <data name="btnPlayPause.Size" type="System.Drawing.Size, System.Drawing">
+    <value>63, 60</value>
+  </data>
+  <data name="btnPlayPause.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;btnPlayPause.Name" xml:space="preserve">
+    <value>btnPlayPause</value>
+  </data>
+  <data name="&gt;&gt;btnPlayPause.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnPlayPause.Parent" xml:space="preserve">
+    <value>pnlPlayer</value>
+  </data>
+  <data name="&gt;&gt;btnPlayPause.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="btnPrevious.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnPrevious.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAABGdBTUEAALGPC/xhBQAAAgRJREFUSEvt
+        VT1v1EAQDR+ioYkUiMT/gJ6KjkDCf6KmQaJAgr+Qgn9CFSk6gogsXRPP7Mx+2h4065yzZ18sX58nrc7j
+        m903+/bt+ODgAfsAa3MRY+K65tcai8jjcU4JEXkkIk/0uarMsbPuHGrzd5w3AJGSiAgif9R4M3kXyv8Q
+        +dT7eNm2IgDUbWcWQCCrBAz8XuNdBNtVV8fO+Z9dJxJ8kro2LSKF8ZwBCMbNEZQxM3/yPl5pPtSmAaAG
+        kQSRYjlnCwiUCRD5g8abBcuqEfFlrroVcS6qJBGBOpUGkQVhAQEzn2isi460PvM+5KoRKKFWrQtnAtMT
+        IM8Q4ITgmf4CwJG1/rseoi+qngyVCCiN1x1wR+AzgQKAT7wNq6w1GK14qLoceQdASj5DcCdRtqkx9DXH
+        ZLO200XLoRItJFBfawzAn1NqurEs+UAnRD3BIok2LlIYY946F3/376m3406SJQRTF+VDrqrqubXuSwxJ
+        Qkh6FsVusvYLXbTjHpQ2JXLvnIsX/YHnnRQ2HVw0R9DfZHWOxqOL9lSfV6ubQ2vDt6bpbi3b72YhQb8D
+        WNAqsn19b9/NpTNZopleBGBys7uP4Pbd0Daur/GFtf6HNjvdjTY7gzxLkNs179mumfnMufBHbzoCtduZ
+        BRDoMobkmfmNxvt8cNbr9Svnwi8E+jfOe8As/gPtZWtUWC5DdAAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="btnPrevious.Location" type="System.Drawing.Point, System.Drawing">
+    <value>310, 144</value>
+  </data>
+  <data name="btnPrevious.Size" type="System.Drawing.Size, System.Drawing">
+    <value>36, 36</value>
+  </data>
+  <data name="btnPrevious.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;btnPrevious.Name" xml:space="preserve">
+    <value>btnPrevious</value>
+  </data>
+  <data name="&gt;&gt;btnPrevious.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnPrevious.Parent" xml:space="preserve">
+    <value>pnlPlayer</value>
+  </data>
+  <data name="&gt;&gt;btnPrevious.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="lblArtist.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblArtist.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 11.25pt</value>
+  </data>
+  <data name="lblArtist.Location" type="System.Drawing.Point, System.Drawing">
+    <value>287, 100</value>
+  </data>
+  <data name="lblArtist.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 20</value>
+  </data>
+  <data name="lblArtist.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="lblArtist.Text" xml:space="preserve">
+    <value>Artist</value>
+  </data>
+  <data name="&gt;&gt;lblArtist.Name" xml:space="preserve">
+    <value>lblArtist</value>
+  </data>
+  <data name="&gt;&gt;lblArtist.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblArtist.Parent" xml:space="preserve">
+    <value>pnlPlayer</value>
+  </data>
+  <data name="&gt;&gt;lblArtist.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="lblTitle.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblTitle.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 26.25pt, style=Bold</value>
+  </data>
+  <data name="lblTitle.Location" type="System.Drawing.Point, System.Drawing">
+    <value>282, 53</value>
+  </data>
+  <data name="lblTitle.Size" type="System.Drawing.Size, System.Drawing">
+    <value>104, 47</value>
+  </data>
+  <data name="lblTitle.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="lblTitle.Text" xml:space="preserve">
+    <value>Song</value>
+  </data>
+  <data name="&gt;&gt;lblTitle.Name" xml:space="preserve">
+    <value>lblTitle</value>
+  </data>
+  <data name="&gt;&gt;lblTitle.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblTitle.Parent" xml:space="preserve">
+    <value>pnlPlayer</value>
+  </data>
+  <data name="&gt;&gt;lblTitle.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
   <data name="lblNowPlaying.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
@@ -30759,7 +30942,7 @@
     <value>pnlPlayer</value>
   </data>
   <data name="&gt;&gt;lblNowPlaying.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>6</value>
   </data>
   <data name="pictureBoxAlbmCover.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -48911,7 +49094,7 @@
     <value>pnlPlayer</value>
   </data>
   <data name="&gt;&gt;pictureBoxAlbmCover.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>7</value>
   </data>
   <data name="pnlPlayer.Location" type="System.Drawing.Point, System.Drawing">
     <value>12, 59</value>

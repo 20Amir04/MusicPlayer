@@ -19,6 +19,7 @@ namespace MusicPlayer
             RoundControl(pnlPlayer, 14);
             RoundControl(pnlPlaylist, 14);
             RoundControl(pictureBoxAlbmCover, 14);
+            RoundControl(btnPlayPause, 30);
         }
 
         private void OnMouseEnterCloseButton(object sender, EventArgs e)
@@ -78,6 +79,11 @@ namespace MusicPlayer
             path.CloseFigure();
 
             control.Region = new Region(path);
+        }
+
+        private void btnPlayPause_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

@@ -34,6 +34,11 @@
             LogoLab = new Label();
             Icon = new PictureBox();
             pnlPlayer = new Panel();
+            lblVolume = new Label();
+            trackBar1 = new TrackBar();
+            lblCurrentTime = new Label();
+            lblSongDuration = new Label();
+            prgsBarFull = new ProgressBar();
             btnRepeat = new Button();
             btnNext = new Button();
             btnPlayPause = new Button();
@@ -43,11 +48,24 @@
             lblNowPlaying = new Label();
             pictureBoxAlbmCover = new PictureBox();
             pnlPlaylist = new Panel();
+            flowLayoutPlaylist = new FlowLayoutPanel();
+            panel2 = new Panel();
+            flowLayoutPanel1 = new FlowLayoutPanel();
+            lblTimeSong = new Label();
+            lblArtistName = new Label();
+            lblSongTitle = new Label();
+            lblNumberOfSong = new Label();
+            btnAddSong = new Button();
+            lblTracks = new Label();
+            lblPlaylist = new Label();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)closeButton).BeginInit();
             ((System.ComponentModel.ISupportInitialize)Icon).BeginInit();
             pnlPlayer.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)trackBar1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBoxAlbmCover).BeginInit();
+            pnlPlaylist.SuspendLayout();
+            panel2.SuspendLayout();
             SuspendLayout();
             // 
             // panel1
@@ -81,6 +99,11 @@
             // pnlPlayer
             // 
             pnlPlayer.BackColor = Color.FromArgb(25, 25, 29);
+            pnlPlayer.Controls.Add(lblVolume);
+            pnlPlayer.Controls.Add(trackBar1);
+            pnlPlayer.Controls.Add(lblCurrentTime);
+            pnlPlayer.Controls.Add(lblSongDuration);
+            pnlPlayer.Controls.Add(prgsBarFull);
             pnlPlayer.Controls.Add(btnRepeat);
             pnlPlayer.Controls.Add(btnNext);
             pnlPlayer.Controls.Add(btnPlayPause);
@@ -92,6 +115,38 @@
             resources.ApplyResources(pnlPlayer, "pnlPlayer");
             pnlPlayer.Name = "pnlPlayer";
             pnlPlayer.Paint += panelPlayer_Paint;
+            // 
+            // lblVolume
+            // 
+            resources.ApplyResources(lblVolume, "lblVolume");
+            lblVolume.ForeColor = Color.FromArgb(160, 160, 170);
+            lblVolume.Name = "lblVolume";
+            lblVolume.Click += lblVolume_Click;
+            // 
+            // trackBar1
+            // 
+            resources.ApplyResources(trackBar1, "trackBar1");
+            trackBar1.Maximum = 100;
+            trackBar1.Name = "trackBar1";
+            // 
+            // lblCurrentTime
+            // 
+            resources.ApplyResources(lblCurrentTime, "lblCurrentTime");
+            lblCurrentTime.ForeColor = Color.FromArgb(160, 160, 170);
+            lblCurrentTime.Name = "lblCurrentTime";
+            // 
+            // lblSongDuration
+            // 
+            resources.ApplyResources(lblSongDuration, "lblSongDuration");
+            lblSongDuration.ForeColor = Color.FromArgb(160, 160, 170);
+            lblSongDuration.Name = "lblSongDuration";
+            // 
+            // prgsBarFull
+            // 
+            prgsBarFull.BackColor = Color.FromArgb(43, 43, 50);
+            prgsBarFull.ForeColor = SystemColors.ControlDarkDark;
+            resources.ApplyResources(prgsBarFull, "prgsBarFull");
+            prgsBarFull.Name = "prgsBarFull";
             // 
             // btnRepeat
             // 
@@ -161,9 +216,83 @@
             // pnlPlaylist
             // 
             pnlPlaylist.BackColor = Color.FromArgb(25, 25, 29);
+            pnlPlaylist.Controls.Add(flowLayoutPlaylist);
+            pnlPlaylist.Controls.Add(panel2);
+            pnlPlaylist.Controls.Add(btnAddSong);
+            pnlPlaylist.Controls.Add(lblTracks);
+            pnlPlaylist.Controls.Add(lblPlaylist);
             resources.ApplyResources(pnlPlaylist, "pnlPlaylist");
             pnlPlaylist.Name = "pnlPlaylist";
             pnlPlaylist.Paint += pnlPlaylist_Paint;
+            // 
+            // flowLayoutPlaylist
+            // 
+            resources.ApplyResources(flowLayoutPlaylist, "flowLayoutPlaylist");
+            flowLayoutPlaylist.Name = "flowLayoutPlaylist";
+            flowLayoutPlaylist.Paint += flowLayoutPlaylist_Paint;
+            // 
+            // panel2
+            // 
+            panel2.Controls.Add(flowLayoutPanel1);
+            panel2.Controls.Add(lblTimeSong);
+            panel2.Controls.Add(lblArtistName);
+            panel2.Controls.Add(lblSongTitle);
+            panel2.Controls.Add(lblNumberOfSong);
+            resources.ApplyResources(panel2, "panel2");
+            panel2.Name = "panel2";
+            // 
+            // flowLayoutPanel1
+            // 
+            flowLayoutPanel1.BackColor = Color.FromArgb(160, 160, 170);
+            resources.ApplyResources(flowLayoutPanel1, "flowLayoutPanel1");
+            flowLayoutPanel1.Name = "flowLayoutPanel1";
+            // 
+            // lblTimeSong
+            // 
+            resources.ApplyResources(lblTimeSong, "lblTimeSong");
+            lblTimeSong.ForeColor = Color.FromArgb(160, 160, 170);
+            lblTimeSong.Name = "lblTimeSong";
+            // 
+            // lblArtistName
+            // 
+            resources.ApplyResources(lblArtistName, "lblArtistName");
+            lblArtistName.ForeColor = Color.FromArgb(160, 160, 170);
+            lblArtistName.Name = "lblArtistName";
+            // 
+            // lblSongTitle
+            // 
+            resources.ApplyResources(lblSongTitle, "lblSongTitle");
+            lblSongTitle.ForeColor = Color.FromArgb(160, 160, 170);
+            lblSongTitle.Name = "lblSongTitle";
+            // 
+            // lblNumberOfSong
+            // 
+            resources.ApplyResources(lblNumberOfSong, "lblNumberOfSong");
+            lblNumberOfSong.ForeColor = Color.FromArgb(160, 160, 170);
+            lblNumberOfSong.Name = "lblNumberOfSong";
+            // 
+            // btnAddSong
+            // 
+            btnAddSong.BackColor = Color.FromArgb(167, 139, 250);
+            btnAddSong.Cursor = Cursors.Hand;
+            btnAddSong.FlatAppearance.BorderSize = 0;
+            resources.ApplyResources(btnAddSong, "btnAddSong");
+            btnAddSong.ForeColor = SystemColors.ActiveCaptionText;
+            btnAddSong.Name = "btnAddSong";
+            btnAddSong.UseVisualStyleBackColor = false;
+            btnAddSong.Click += btnAddSong_Click;
+            // 
+            // lblTracks
+            // 
+            resources.ApplyResources(lblTracks, "lblTracks");
+            lblTracks.ForeColor = Color.FromArgb(160, 160, 170);
+            lblTracks.Name = "lblTracks";
+            lblTracks.Click += lblTracks_Click;
+            // 
+            // lblPlaylist
+            // 
+            resources.ApplyResources(lblPlaylist, "lblPlaylist");
+            lblPlaylist.Name = "lblPlaylist";
             // 
             // MusicPlayer
             // 
@@ -185,7 +314,12 @@
             ((System.ComponentModel.ISupportInitialize)Icon).EndInit();
             pnlPlayer.ResumeLayout(false);
             pnlPlayer.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)trackBar1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBoxAlbmCover).EndInit();
+            pnlPlaylist.ResumeLayout(false);
+            pnlPlaylist.PerformLayout();
+            panel2.ResumeLayout(false);
+            panel2.PerformLayout();
             ResumeLayout(false);
         }
 
@@ -205,5 +339,20 @@
         private Label lblArtist;
         private Button btnRepeat;
         private Button btnNext;
+        private ProgressBar prgsBarFull;
+        private Label lblCurrentTime;
+        private Label lblSongDuration;
+        private TrackBar trackBar1;
+        private Label lblVolume;
+        private Label lblTracks;
+        private Label lblPlaylist;
+        private Button btnAddSong;
+        private Panel panel2;
+        private Label lblNumberOfSong;
+        private Label lblTimeSong;
+        private Label lblArtistName;
+        private Label lblSongTitle;
+        private FlowLayoutPanel flowLayoutPlaylist;
+        private FlowLayoutPanel flowLayoutPanel1;
     }
 }

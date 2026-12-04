@@ -30695,6 +30695,141 @@
   <data name="&gt;&gt;panel1.ZOrder" xml:space="preserve">
     <value>2</value>
   </data>
+  <data name="lblVolume.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblVolume.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 8.25pt</value>
+  </data>
+  <data name="lblVolume.Location" type="System.Drawing.Point, System.Drawing">
+    <value>589, 131</value>
+  </data>
+  <data name="lblVolume.Size" type="System.Drawing.Size, System.Drawing">
+    <value>34, 13</value>
+  </data>
+  <data name="lblVolume.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="lblVolume.Text" xml:space="preserve">
+    <value>100%</value>
+  </data>
+  <data name="&gt;&gt;lblVolume.Name" xml:space="preserve">
+    <value>lblVolume</value>
+  </data>
+  <data name="&gt;&gt;lblVolume.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblVolume.Parent" xml:space="preserve">
+    <value>pnlPlayer</value>
+  </data>
+  <data name="&gt;&gt;lblVolume.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="trackBar1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>558, 147</value>
+  </data>
+  <data name="trackBar1.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
+    <value>No</value>
+  </data>
+  <data name="trackBar1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>90, 45</value>
+  </data>
+  <data name="trackBar1.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;trackBar1.Name" xml:space="preserve">
+    <value>trackBar1</value>
+  </data>
+  <data name="&gt;&gt;trackBar1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TrackBar, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;trackBar1.Parent" xml:space="preserve">
+    <value>pnlPlayer</value>
+  </data>
+  <data name="&gt;&gt;trackBar1.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lblCurrentTime.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblCurrentTime.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 8.25pt</value>
+  </data>
+  <data name="lblCurrentTime.Location" type="System.Drawing.Point, System.Drawing">
+    <value>278, 223</value>
+  </data>
+  <data name="lblCurrentTime.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 13</value>
+  </data>
+  <data name="lblCurrentTime.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="lblCurrentTime.Text" xml:space="preserve">
+    <value>current</value>
+  </data>
+  <data name="&gt;&gt;lblCurrentTime.Name" xml:space="preserve">
+    <value>lblCurrentTime</value>
+  </data>
+  <data name="&gt;&gt;lblCurrentTime.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblCurrentTime.Parent" xml:space="preserve">
+    <value>pnlPlayer</value>
+  </data>
+  <data name="&gt;&gt;lblCurrentTime.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lblSongDuration.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblSongDuration.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 8.25pt</value>
+  </data>
+  <data name="lblSongDuration.Location" type="System.Drawing.Point, System.Drawing">
+    <value>596, 223</value>
+  </data>
+  <data name="lblSongDuration.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 13</value>
+  </data>
+  <data name="lblSongDuration.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="lblSongDuration.Text" xml:space="preserve">
+    <value>duration</value>
+  </data>
+  <data name="&gt;&gt;lblSongDuration.Name" xml:space="preserve">
+    <value>lblSongDuration</value>
+  </data>
+  <data name="&gt;&gt;lblSongDuration.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblSongDuration.Parent" xml:space="preserve">
+    <value>pnlPlayer</value>
+  </data>
+  <data name="&gt;&gt;lblSongDuration.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="prgsBarFull.Location" type="System.Drawing.Point, System.Drawing">
+    <value>282, 210</value>
+  </data>
+  <data name="prgsBarFull.Size" type="System.Drawing.Size, System.Drawing">
+    <value>362, 10</value>
+  </data>
+  <data name="prgsBarFull.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;prgsBarFull.Name" xml:space="preserve">
+    <value>prgsBarFull</value>
+  </data>
+  <data name="&gt;&gt;prgsBarFull.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ProgressBar, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;prgsBarFull.Parent" xml:space="preserve">
+    <value>pnlPlayer</value>
+  </data>
+  <data name="&gt;&gt;prgsBarFull.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
   <data name="btnRepeat.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Flat</value>
   </data>
@@ -30734,7 +30869,7 @@
     <value>pnlPlayer</value>
   </data>
   <data name="&gt;&gt;btnRepeat.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>5</value>
   </data>
   <data name="btnNext.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Flat</value>
@@ -30777,7 +30912,7 @@
     <value>pnlPlayer</value>
   </data>
   <data name="&gt;&gt;btnNext.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>6</value>
   </data>
   <data name="btnPlayPause.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Flat</value>
@@ -30814,7 +30949,7 @@
     <value>pnlPlayer</value>
   </data>
   <data name="&gt;&gt;btnPlayPause.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>7</value>
   </data>
   <data name="btnPrevious.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
     <value>Flat</value>
@@ -30852,7 +30987,7 @@
     <value>pnlPlayer</value>
   </data>
   <data name="&gt;&gt;btnPrevious.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>8</value>
   </data>
   <data name="lblArtist.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -30882,7 +31017,7 @@
     <value>pnlPlayer</value>
   </data>
   <data name="&gt;&gt;lblArtist.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>9</value>
   </data>
   <data name="lblTitle.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -30912,7 +31047,7 @@
     <value>pnlPlayer</value>
   </data>
   <data name="&gt;&gt;lblTitle.ZOrder" xml:space="preserve">
-    <value>5</value>
+    <value>10</value>
   </data>
   <data name="lblNowPlaying.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -30942,7 +31077,7 @@
     <value>pnlPlayer</value>
   </data>
   <data name="&gt;&gt;lblNowPlaying.ZOrder" xml:space="preserve">
-    <value>6</value>
+    <value>11</value>
   </data>
   <data name="pictureBoxAlbmCover.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -49094,7 +49229,7 @@
     <value>pnlPlayer</value>
   </data>
   <data name="&gt;&gt;pictureBoxAlbmCover.ZOrder" xml:space="preserve">
-    <value>7</value>
+    <value>12</value>
   </data>
   <data name="pnlPlayer.Location" type="System.Drawing.Point, System.Drawing">
     <value>12, 59</value>
@@ -49116,6 +49251,294 @@
   </data>
   <data name="&gt;&gt;pnlPlayer.ZOrder" xml:space="preserve">
     <value>1</value>
+  </data>
+  <data name="flowLayoutPlaylist.AutoScroll" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="flowLayoutPlaylist.FlowDirection" type="System.Windows.Forms.FlowDirection, System.Windows.Forms">
+    <value>TopDown</value>
+  </data>
+  <data name="flowLayoutPlaylist.Location" type="System.Drawing.Point, System.Drawing">
+    <value>36, 125</value>
+  </data>
+  <data name="flowLayoutPlaylist.Size" type="System.Drawing.Size, System.Drawing">
+    <value>610, 185</value>
+  </data>
+  <data name="flowLayoutPlaylist.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="flowLayoutPlaylist.WrapContents" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;flowLayoutPlaylist.Name" xml:space="preserve">
+    <value>flowLayoutPlaylist</value>
+  </data>
+  <data name="&gt;&gt;flowLayoutPlaylist.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;flowLayoutPlaylist.Parent" xml:space="preserve">
+    <value>pnlPlaylist</value>
+  </data>
+  <data name="&gt;&gt;flowLayoutPlaylist.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="flowLayoutPanel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 33</value>
+  </data>
+  <data name="flowLayoutPanel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>610, 1</value>
+  </data>
+  <data name="flowLayoutPanel1.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;flowLayoutPanel1.Name" xml:space="preserve">
+    <value>flowLayoutPanel1</value>
+  </data>
+  <data name="&gt;&gt;flowLayoutPanel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.FlowLayoutPanel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;flowLayoutPanel1.Parent" xml:space="preserve">
+    <value>panel2</value>
+  </data>
+  <data name="&gt;&gt;flowLayoutPanel1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="lblTimeSong.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblTimeSong.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Franklin Gothic Medium Cond, 9.75pt</value>
+  </data>
+  <data name="lblTimeSong.Location" type="System.Drawing.Point, System.Drawing">
+    <value>505, 9</value>
+  </data>
+  <data name="lblTimeSong.Size" type="System.Drawing.Size, System.Drawing">
+    <value>31, 17</value>
+  </data>
+  <data name="lblTimeSong.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="lblTimeSong.Text" xml:space="preserve">
+    <value>TIME</value>
+  </data>
+  <data name="&gt;&gt;lblTimeSong.Name" xml:space="preserve">
+    <value>lblTimeSong</value>
+  </data>
+  <data name="&gt;&gt;lblTimeSong.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblTimeSong.Parent" xml:space="preserve">
+    <value>panel2</value>
+  </data>
+  <data name="&gt;&gt;lblTimeSong.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="lblArtistName.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblArtistName.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Franklin Gothic Medium Cond, 9.75pt</value>
+  </data>
+  <data name="lblArtistName.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblArtistName.Location" type="System.Drawing.Point, System.Drawing">
+    <value>295, 9</value>
+  </data>
+  <data name="lblArtistName.Size" type="System.Drawing.Size, System.Drawing">
+    <value>41, 17</value>
+  </data>
+  <data name="lblArtistName.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="lblArtistName.Text" xml:space="preserve">
+    <value>ARTIST</value>
+  </data>
+  <data name="&gt;&gt;lblArtistName.Name" xml:space="preserve">
+    <value>lblArtistName</value>
+  </data>
+  <data name="&gt;&gt;lblArtistName.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblArtistName.Parent" xml:space="preserve">
+    <value>panel2</value>
+  </data>
+  <data name="&gt;&gt;lblArtistName.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lblSongTitle.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblSongTitle.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Franklin Gothic Medium Cond, 9.75pt</value>
+  </data>
+  <data name="lblSongTitle.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="lblSongTitle.Location" type="System.Drawing.Point, System.Drawing">
+    <value>60, 9</value>
+  </data>
+  <data name="lblSongTitle.Size" type="System.Drawing.Size, System.Drawing">
+    <value>32, 17</value>
+  </data>
+  <data name="lblSongTitle.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="lblSongTitle.Text" xml:space="preserve">
+    <value>TITLE</value>
+  </data>
+  <data name="&gt;&gt;lblSongTitle.Name" xml:space="preserve">
+    <value>lblSongTitle</value>
+  </data>
+  <data name="&gt;&gt;lblSongTitle.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblSongTitle.Parent" xml:space="preserve">
+    <value>panel2</value>
+  </data>
+  <data name="&gt;&gt;lblSongTitle.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="lblNumberOfSong.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblNumberOfSong.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Franklin Gothic Book, 9.75pt</value>
+  </data>
+  <data name="lblNumberOfSong.Location" type="System.Drawing.Point, System.Drawing">
+    <value>15, 9</value>
+  </data>
+  <data name="lblNumberOfSong.Size" type="System.Drawing.Size, System.Drawing">
+    <value>16, 17</value>
+  </data>
+  <data name="lblNumberOfSong.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblNumberOfSong.Text" xml:space="preserve">
+    <value>#</value>
+  </data>
+  <data name="&gt;&gt;lblNumberOfSong.Name" xml:space="preserve">
+    <value>lblNumberOfSong</value>
+  </data>
+  <data name="&gt;&gt;lblNumberOfSong.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblNumberOfSong.Parent" xml:space="preserve">
+    <value>panel2</value>
+  </data>
+  <data name="&gt;&gt;lblNumberOfSong.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="panel2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>36, 85</value>
+  </data>
+  <data name="panel2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>610, 34</value>
+  </data>
+  <data name="panel2.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;panel2.Name" xml:space="preserve">
+    <value>panel2</value>
+  </data>
+  <data name="&gt;&gt;panel2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panel2.Parent" xml:space="preserve">
+    <value>pnlPlaylist</value>
+  </data>
+  <data name="&gt;&gt;panel2.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="btnAddSong.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Flat</value>
+  </data>
+  <data name="btnAddSong.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Franklin Gothic Medium Cond, 12pt</value>
+  </data>
+  <data name="btnAddSong.Location" type="System.Drawing.Point, System.Drawing">
+    <value>514, 22</value>
+  </data>
+  <data name="btnAddSong.Size" type="System.Drawing.Size, System.Drawing">
+    <value>130, 32</value>
+  </data>
+  <data name="btnAddSong.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="btnAddSong.Text" xml:space="preserve">
+    <value>+ Add music</value>
+  </data>
+  <data name="&gt;&gt;btnAddSong.Name" xml:space="preserve">
+    <value>btnAddSong</value>
+  </data>
+  <data name="&gt;&gt;btnAddSong.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;btnAddSong.Parent" xml:space="preserve">
+    <value>pnlPlaylist</value>
+  </data>
+  <data name="&gt;&gt;btnAddSong.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="lblTracks.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblTracks.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Franklin Gothic Book, 9.75pt</value>
+  </data>
+  <data name="lblTracks.Location" type="System.Drawing.Point, System.Drawing">
+    <value>31, 50</value>
+  </data>
+  <data name="lblTracks.Size" type="System.Drawing.Size, System.Drawing">
+    <value>53, 17</value>
+  </data>
+  <data name="lblTracks.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="lblTracks.Text" xml:space="preserve">
+    <value># tracks</value>
+  </data>
+  <data name="&gt;&gt;lblTracks.Name" xml:space="preserve">
+    <value>lblTracks</value>
+  </data>
+  <data name="&gt;&gt;lblTracks.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblTracks.Parent" xml:space="preserve">
+    <value>pnlPlaylist</value>
+  </data>
+  <data name="&gt;&gt;lblTracks.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="lblPlaylist.AutoSize" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="lblPlaylist.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Franklin Gothic Book, 14.25pt, style=Bold</value>
+  </data>
+  <data name="lblPlaylist.Location" type="System.Drawing.Point, System.Drawing">
+    <value>28, 25</value>
+  </data>
+  <data name="lblPlaylist.Size" type="System.Drawing.Size, System.Drawing">
+    <value>119, 24</value>
+  </data>
+  <data name="lblPlaylist.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="lblPlaylist.Text" xml:space="preserve">
+    <value>Your playlist</value>
+  </data>
+  <data name="&gt;&gt;lblPlaylist.Name" xml:space="preserve">
+    <value>lblPlaylist</value>
+  </data>
+  <data name="&gt;&gt;lblPlaylist.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;lblPlaylist.Parent" xml:space="preserve">
+    <value>pnlPlaylist</value>
+  </data>
+  <data name="&gt;&gt;lblPlaylist.ZOrder" xml:space="preserve">
+    <value>4</value>
   </data>
   <data name="pnlPlaylist.Location" type="System.Drawing.Point, System.Drawing">
     <value>12, 372</value>

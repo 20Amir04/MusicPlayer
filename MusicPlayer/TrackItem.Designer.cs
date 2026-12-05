@@ -57,6 +57,7 @@
             lblTrackName.Size = new Size(29, 17);
             lblTrackName.TabIndex = 1;
             lblTrackName.Text = "Title";
+            lblTrackName.Click += lblTrackName_Click;
             // 
             // lblArtistTrack
             // 
@@ -108,8 +109,11 @@
             Controls.Add(lblTrackName);
             Controls.Add(lblNumber);
             Name = "TrackItem";
-            Size = new Size(600, 30);
+            Size = new Size(590, 30);
             Load += TrackItem_Load;
+            MouseEnter += TrackItem_MouseEnter;
+            MouseLeave += TrackItem_MouseLeave;
+            MouseMove += TrackItem_MouseMove;
             ResumeLayout(false);
             PerformLayout();
         }

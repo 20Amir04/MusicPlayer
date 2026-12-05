@@ -28,12 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MusicPlayer));
             panel1 = new Panel();
             closeButton = new PictureBox();
             LogoLab = new Label();
             Icon = new PictureBox();
             pnlPlayer = new Panel();
+            player = new AxWMPLib.AxWindowsMediaPlayer();
             lblVolume = new Label();
             trackBar1 = new TrackBar();
             lblCurrentTime = new Label();
@@ -56,12 +58,14 @@
             lblSongTitle = new Label();
             lblNumberOfSong = new Label();
             btnAddSong = new Button();
-            lblTracks = new Label();
+            lblTracksCount = new Label();
             lblPlaylist = new Label();
+            timer1 = new System.Windows.Forms.Timer(components);
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)closeButton).BeginInit();
             ((System.ComponentModel.ISupportInitialize)Icon).BeginInit();
             pnlPlayer.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)player).BeginInit();
             ((System.ComponentModel.ISupportInitialize)trackBar1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBoxAlbmCover).BeginInit();
             pnlPlaylist.SuspendLayout();
@@ -99,6 +103,7 @@
             // pnlPlayer
             // 
             pnlPlayer.BackColor = Color.FromArgb(25, 25, 29);
+            pnlPlayer.Controls.Add(player);
             pnlPlayer.Controls.Add(lblVolume);
             pnlPlayer.Controls.Add(trackBar1);
             pnlPlayer.Controls.Add(lblCurrentTime);
@@ -116,6 +121,14 @@
             pnlPlayer.Name = "pnlPlayer";
             pnlPlayer.Paint += panelPlayer_Paint;
             // 
+            // player
+            // 
+            resources.ApplyResources(player, "player");
+            player.Name = "player";
+            player.OcxState = (AxHost.State)resources.GetObject("player.OcxState");
+            player.PlayStateChange += player_PlayStateChange;
+            player.Enter += player_Enter;
+            // 
             // lblVolume
             // 
             resources.ApplyResources(lblVolume, "lblVolume");
@@ -128,6 +141,7 @@
             resources.ApplyResources(trackBar1, "trackBar1");
             trackBar1.Maximum = 100;
             trackBar1.Name = "trackBar1";
+            trackBar1.Scroll += trackBar1_Scroll;
             // 
             // lblCurrentTime
             // 
@@ -147,6 +161,7 @@
             prgsBarFull.ForeColor = SystemColors.ControlDarkDark;
             resources.ApplyResources(prgsBarFull, "prgsBarFull");
             prgsBarFull.Name = "prgsBarFull";
+            prgsBarFull.MouseDown += prgsBarFull_MouseDown;
             // 
             // btnRepeat
             // 
@@ -157,6 +172,7 @@
             resources.ApplyResources(btnRepeat, "btnRepeat");
             btnRepeat.Name = "btnRepeat";
             btnRepeat.UseVisualStyleBackColor = true;
+            btnRepeat.Click += btnRepeat_Click;
             // 
             // btnNext
             // 
@@ -167,15 +183,16 @@
             resources.ApplyResources(btnNext, "btnNext");
             btnNext.Name = "btnNext";
             btnNext.UseVisualStyleBackColor = true;
+            btnNext.Click += btnNext_Click;
             // 
             // btnPlayPause
             // 
             btnPlayPause.BackColor = Color.FromArgb(167, 139, 250);
+            resources.ApplyResources(btnPlayPause, "btnPlayPause");
             btnPlayPause.Cursor = Cursors.Hand;
             btnPlayPause.FlatAppearance.BorderSize = 0;
             btnPlayPause.FlatAppearance.MouseDownBackColor = Color.FromArgb(41, 32, 57);
             btnPlayPause.FlatAppearance.MouseOverBackColor = Color.FromArgb(47, 32, 57);
-            resources.ApplyResources(btnPlayPause, "btnPlayPause");
             btnPlayPause.Name = "btnPlayPause";
             btnPlayPause.UseVisualStyleBackColor = false;
             btnPlayPause.Click += btnPlayPause_Click;
@@ -189,6 +206,7 @@
             resources.ApplyResources(btnPrevious, "btnPrevious");
             btnPrevious.Name = "btnPrevious";
             btnPrevious.UseVisualStyleBackColor = true;
+            btnPrevious.Click += btnPrevious_Click;
             // 
             // lblArtist
             // 
@@ -199,6 +217,7 @@
             // 
             resources.ApplyResources(lblTitle, "lblTitle");
             lblTitle.Name = "lblTitle";
+            lblTitle.Click += lblTitle_Click;
             // 
             // lblNowPlaying
             // 
@@ -219,7 +238,7 @@
             pnlPlaylist.Controls.Add(flowLayoutPlaylist);
             pnlPlaylist.Controls.Add(panel2);
             pnlPlaylist.Controls.Add(btnAddSong);
-            pnlPlaylist.Controls.Add(lblTracks);
+            pnlPlaylist.Controls.Add(lblTracksCount);
             pnlPlaylist.Controls.Add(lblPlaylist);
             resources.ApplyResources(pnlPlaylist, "pnlPlaylist");
             pnlPlaylist.Name = "pnlPlaylist";
@@ -267,6 +286,7 @@
             // 
             // lblNumberOfSong
             // 
+            lblNumberOfSong.FlatStyle = FlatStyle.Flat;
             resources.ApplyResources(lblNumberOfSong, "lblNumberOfSong");
             lblNumberOfSong.ForeColor = Color.FromArgb(160, 160, 170);
             lblNumberOfSong.Name = "lblNumberOfSong";
@@ -282,17 +302,22 @@
             btnAddSong.UseVisualStyleBackColor = false;
             btnAddSong.Click += btnAddSong_Click;
             // 
-            // lblTracks
+            // lblTracksCount
             // 
-            resources.ApplyResources(lblTracks, "lblTracks");
-            lblTracks.ForeColor = Color.FromArgb(160, 160, 170);
-            lblTracks.Name = "lblTracks";
-            lblTracks.Click += lblTracks_Click;
+            resources.ApplyResources(lblTracksCount, "lblTracksCount");
+            lblTracksCount.ForeColor = Color.FromArgb(160, 160, 170);
+            lblTracksCount.Name = "lblTracksCount";
+            lblTracksCount.Click += lblTracks_Click;
             // 
             // lblPlaylist
             // 
             resources.ApplyResources(lblPlaylist, "lblPlaylist");
             lblPlaylist.Name = "lblPlaylist";
+            // 
+            // timer1
+            // 
+            timer1.Enabled = true;
+            timer1.Tick += timer1_Tick;
             // 
             // MusicPlayer
             // 
@@ -314,6 +339,7 @@
             ((System.ComponentModel.ISupportInitialize)Icon).EndInit();
             pnlPlayer.ResumeLayout(false);
             pnlPlayer.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)player).EndInit();
             ((System.ComponentModel.ISupportInitialize)trackBar1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBoxAlbmCover).EndInit();
             pnlPlaylist.ResumeLayout(false);
@@ -344,7 +370,7 @@
         private Label lblSongDuration;
         private TrackBar trackBar1;
         private Label lblVolume;
-        private Label lblTracks;
+        private Label lblTracksCount;
         private Label lblPlaylist;
         private Button btnAddSong;
         private Panel panel2;
@@ -354,5 +380,7 @@
         private Label lblSongTitle;
         private FlowLayoutPanel flowLayoutPlaylist;
         private FlowLayoutPanel flowLayoutPanel1;
+        private AxWMPLib.AxWindowsMediaPlayer player;
+        private System.Windows.Forms.Timer timer1;
     }
 }
